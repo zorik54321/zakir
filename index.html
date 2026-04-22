@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kena Alu | Gaming Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* --- CSS STYLES --- */
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --accent-color: #00d2ff;
+            --text-main: #ffffff;
+            --text-dim: #8b949e;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background: rgba(13, 17, 23, 0.95);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent-color);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h3 {
+            color: #4ade80; /* Greenish text from video */
+            font-weight: 400;
+            margin-bottom: 10px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero .typing-text {
+            font-size: 1.5rem;
+            color: var(--accent-color);
+            min-height: 1.6em;
+        }
+
+        .btn-play {
+            margin-top: 30px;
+            padding: 12px 30px;
+            background: var(--accent-color);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: transform 0.3s;
+        }
+
+        .btn-play:hover {
+            transform: scale(1.05);
+        }
+
+        /* About & Service Sections */
+        .section {
+            padding: 80px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 4px;
+            background: var(--accent-color);
+            margin: 10px auto;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 10px;
+            border: 1px solid #30363d;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: var(--accent-color);
+        }
+
+        /* Skill Bars */
+        .skill-box {
+            margin-bottom: 20px;
+        }
+
+        .skill-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 10px;
+            background: #30363d;
+            border-radius: 5px;
+        }
+
+        .progress {
+            height: 100%;
+            background: var(--accent-color);
+            border-radius: 5px;
+        }
+
+        /* Contact Form */
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 15px;
+            background: var(--card-bg);
+            border: 1px solid #30363d;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .btn-send {
+            background: #ff4b2b; /* Reddish button from video */
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .contact-container { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Welcome to our site</div>
+        <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">ABOUT</a></li>
+            <li><a href="#">SERVICE</a></li>
+            <li><a href="#">SKILL</a></li>
+            <li><a href="#">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h3>hello </h3>
+        <h1>i am G.zakir</h1>
+        
+        <div class="typing-text" id="typewriter"></div>
+        <button class="btn-play">see our services
+        </button>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">About Me</h2>
+        <div class="card" style="display: flex; align-items: center; gap: 20px;">
+            <img src="https://via.placeholder.com/100" alt="Free Fire icon" style="border-radius: 5px;">
+            <div>
+                <h3>i am student,Gamer<br>&Coder</h3></h3>
+                <p style="color: var(--text-dim); font-size: 0.9rem;">I am a Free Fire player and coder, its been 2 years old since i started</p>
+                <div style="display: flex; gap: 30px; margin-top: 15px;">
+                    <div><strong>50+</strong><br><small>Booyah count</small></div>
+                    <div><strong></strong>100</strong><br><small>Eliminate</small></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">My Skills</h2>
+        <div class="grid">
+            <div class="skill-box">
+                <div class="skill-info"><span>Gaming</span><span>93%</span></div>
+                <div class="progress-bar"><div class="progress" style="width: 93%;"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-info"><span>Coding</span><span>85%</span></div>
+                <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+            </div>
+            <div class="skill-box">
+                <div class="skill-info"><span>Trading</span><span>65%</span></div>
+                <div class="progress-bar"><div class="progress" style="width: 65%;"></div></div>
+                </div>
+           <div class="skill-box">
+                <div class="skill-info"><span>others</span><span>70%</span></div>
+                <div class="progress-bar"><div class="progress" style="width: 70%;"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="contact-container">
+            <form>
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea rows="5" placeholder="Project Details"></textarea>
+               <center> <button type="submit" class="btn-send">📬SEND MESSAGE</button></center>
+            </form>
+            <div>
+                <h3>💳Mrsanta2583</h3>
+                <p>This is my free fire id if you want to play with me in any time i am free contact me in this phone number</p>
+                <p style="margin-top: 20px;">☎️ +251-989637720</p>
+                <p>📩 -dawmurad@gmail.com</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const textElement = document.getElementById('typewriter');
+        const phrases = [" Free Fire player!", "shotgun king", "pro gamer"];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        let typeSpeed = 150;
+
+        function type() {
+            const currentPhrase = phrases[phraseIndex];
+            
+            if (isDeleting) {
+                textElement.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+                typeSpeed = 50;
+            } else {
+                textElement.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+                typeSpeed = 150;
+            }
+
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                isDeleting = true;
+                typeSpeed = 500; // Pause at the end
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+                typeSpeed = 500;
+            }
+
+            setTimeout(type, typeSpeed);
+        }
+
+        // Start the effect
+        document.addEventListener('DOMContentLoaded', type);
+    </script>
+
+</body>
+</html>
